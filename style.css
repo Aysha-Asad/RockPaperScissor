@@ -349,9 +349,7 @@ h1 {
 }
 
 /* Utility classes */
-.hidden {
-    display: none !important;
-}
+
 
 /* Responsive */
 @media (max-width: 768px) {

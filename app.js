@@ -21,11 +21,11 @@ function addHistoryDot(result) {
     const history = document.getElementById('history');
     const dot = document.createElement('div');
     dot.className = 'dot';
-    
     if (result === 'win') {
         dot.classList.add('win');
     } else if (result === 'lose') {
         dot.classList.add('lose');
+    } else if (result === 'draw') {
         dot.classList.add('draw');
     }
     
